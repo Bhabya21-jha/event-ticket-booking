@@ -30,7 +30,7 @@ function Signup() {
         <br />
         <input name="email" type="email" placeholder="Email" onChange={handleChange} required />
         <br />
-        <input name="password" type="password" placeholder="Password" onChange={handleChange} minLength={6} required />
+        <input name="password" type="password" placeholder="Password (8+ chars, letter and number)" onChange={handleChange} minLength={8} required />
         <br />
         <button type="submit">Signup</button>
       </form>
